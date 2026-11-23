@@ -31,11 +31,11 @@ Proper implementation may additionally require consideration of:
 
 The file also includes a number of macros that must be interpreted, particularly for higher-order composition methods, coefficient manipulation and comment blocks. These macros are interpreted by [Zymplectic](https://github.com/Zymplectic/Zymplectic-Project) using up to 512-bit precision. The corresponding methods can also be found in the referenced literature.
 
-:exclamation: The references listed below may not exactly match the representations used in `integrators.txt`:
+:exclamation: Methods presented in the listed references may differ in the representations used in `integrators.txt`:
 
-- The naming conventions used for different methods may differ from those found in the literature. Splitting coefficients are often published without an associated name of the method. Suggestions for renaming are welcome.
+- New method names are designated if no name is clearly established in literature.
 - Coefficients are often expressed in cumulative form in the literature. They are consistently presented as $(c,d)$ in `integrators.txt`.
-- Coefficients published in the literature occasionally contain only a limited number of accurate digits. Some methods have been revisited in the Zymplectic project, increasing the number of accurate decimals to 77 rounding the last decimal.
+- Certain methods have had their number of accurate decimals increased to 76 (rounded).
 - Certain coefficients are presented algebraically in the literature but are represented numerically in `integrators.txt`.
 
 `integrators.txt` is published and maintained as part of the [Zymplectic project](https://github.com/Zymplectic/Zymplectic-Project)
